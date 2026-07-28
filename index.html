@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURELIS — Timeless Interiors</title>
+
+  <!-- Google Fonts: Cormorant Garamond for elegant headings, Inter for clean body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Our own stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================= -->
+  <!-- NAVIGATION BAR (fixed to top) -->
+  <!-- ============================= -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+
+      <!-- Logo / brand name -->
+      <a href="#home" class="logo">AUREL<span class="logo-accent">IS</span></a>
+
+      <!-- Main navigation links (hidden on mobile, shown on desktop) -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#services" class="nav-link" data-section="services">Services</a>
+        <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <!-- Call-to-action button (hidden on small mobile to save space) -->
+      <a href="#contact" class="btn btn-primary nav-cta">Get Started</a>
+
+      <!-- Hamburger icon for mobile menu -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile dropdown menu (shown only on small screens when hamburger is clicked) -->
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="#home" class="mobile-link" data-section="home">Home</a>
+      <a href="#about" class="mobile-link" data-section="about">About</a>
+      <a href="#services" class="mobile-link" data-section="services">Services</a>
+      <a href="#gallery" class="mobile-link" data-section="gallery">Gallery</a>
+      <a href="#contact" class="mobile-link" data-section="contact">Contact</a>
+      <a href="#contact" class="btn btn-primary mobile-cta">Get Started</a>
+    </nav>
+  </header>
+
+  <!-- ============================= -->
+  <!-- HERO SECTION -->
+  <!-- ============================= -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content fade-in">
+      <p class="eyebrow">Interior Architecture &amp; Design Studio</p>
+      <h1 class="hero-title">Spaces that feel<br /><em>quietly extraordinary.</em></h1>
+      <p class="hero-subtitle">
+        AURELIS crafts refined interiors for homes and hospitality spaces —
+        where every material, line, and shadow is chosen with intention.
+      </p>
+      <div class="hero-actions">
+        <a href="#gallery" class="btn btn-primary">View Our Work</a>
+        <a href="#about" class="btn btn-ghost">Learn More</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============================= -->
+  <!-- ABOUT SECTION -->
+  <!-- ============================= -->
+  <section class="about" id="about">
+    <div class="section-container about-grid">
+
+      <div class="about-image fade-in">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Elegant minimalist living room designed by AURELIS" />
+      </div>
+
+      <div class="about-text fade-in">
+        <p class="eyebrow">About the Studio</p>
+        <h2 class="section-title">Designed around how you actually live</h2>
+        <p class="section-text">
+          Founded on the belief that beautiful spaces should also be honest ones,
+          AURELIS blends warm materials, considered lighting, and restrained detail
+          to create interiors that age gracefully — not trends that fade.
+        </p>
+        <p class="section-text">
+          Every project begins with a conversation, not a mood board. We listen first,
+          then design a space that reflects the people who will actually live in it.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number">14</span>
+            <span class="stat-label">Years of practice</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">120+</span>
+            <span class="stat-label">Spaces completed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">9</span>
+            <span class="stat-label">Design awards</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- SERVICES SECTION -->
+  <!-- ============================= -->
+  <section class="services" id="services">
+    <div class="section-container">
+      <p class="eyebrow center">What We Offer</p>
+      <h2 class="section-title center">Our Services</h2>
+      <p class="section-text center intro-text">
+        From a single room refresh to a full residence, our studio guides every
+        stage of the design journey with care and precision.
+      </p>
+
+      <div class="services-grid">
+
+        <div class="service-card fade-in">
+          <div class="service-icon">✦</div>
+          <h3>Residential Design</h3>
+          <p>Full-service interior design for homes, tailored to how each family lives, gathers, and rests.</p>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon">◆</div>
+          <h3>Hospitality Interiors</h3>
+          <p>Boutique hotels and restaurants designed to feel personal, memorable, and unmistakably yours.</p>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon">✧</div>
+          <h3>Space Planning</h3>
+          <p>Thoughtful layouts that balance flow, light, and function before a single finish is chosen.</p>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon">◇</div>
+          <h3>Styling &amp; Sourcing</h3>
+          <p>Curated furniture, art, and objects sourced from artisans and makers around the world.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- GALLERY SECTION -->
+  <!-- ============================= -->
+  <section class="gallery" id="gallery">
+    <div class="section-container">
+      <p class="eyebrow center">Selected Work</p>
+      <h2 class="section-title center">Gallery</h2>
+
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in large">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Modern living room with warm lighting" />
+          <span class="gallery-caption">The Hartwell Residence</span>
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="Minimalist bedroom interior" />
+          <span class="gallery-caption">Quiet Quarters</span>
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Elegant kitchen with marble island" />
+          <span class="gallery-caption">Marble &amp; Oak Kitchen</span>
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=800&q=80" alt="Boutique hotel lobby lounge" />
+          <span class="gallery-caption">The Aldern Lounge</span>
+        </div>
+        <div class="gallery-item fade-in large">
+          <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80" alt="Bright dining room with designer chairs" />
+          <span class="gallery-caption">Sunlit Dining</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- CONTACT SECTION -->
+  <!-- ============================= -->
+  <section class="contact" id="contact">
+    <div class="section-container contact-grid">
+
+      <div class="contact-text fade-in">
+        <p class="eyebrow">Get In Touch</p>
+        <h2 class="section-title">Let's design something quietly extraordinary</h2>
+        <p class="section-text">
+          Tell us about your space and we'll be in touch within two business days
+          to schedule an initial consultation.
+        </p>
+
+        <ul class="contact-details">
+          <li><strong>Studio</strong> 24 Marlow Lane, London</li>
+          <li><strong>Email</strong> hello@aurelis-studio.com</li>
+          <li><strong>Phone</strong> +44 20 7946 0912</li>
+        </ul>
+      </div>
+
+      <form class="contact-form fade-in" id="contactForm">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your project" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- FOOTER -->
+  <!-- ============================= -->
+  <footer class="footer">
+    <div class="section-container footer-inner">
+      <a href="#home" class="logo footer-logo">AUREL<span class="logo-accent">IS</span></a>
+      <p class="footer-text">Timeless interiors, designed with intention.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 AURELIS Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Our own JavaScript file, loaded at the end so the HTML loads first -->
+  <script src="script.js"></script>
+</body>
+</html>
